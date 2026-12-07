@@ -11,6 +11,10 @@
 <a href="https://linkedin.com/in/rajverma04"><img width="24%" src="assets/btn-linkedin.svg" alt="LinkedIn — Raj Kumar Verma"/></a>
 <a href="mailto:rajkumargrd56@gmail.com"><img width="24%" src="assets/btn-email.svg" alt="Email — rajkumargrd56@gmail.com"/></a>
 
+<br/><br/>
+<a href="https://github.com/rajverma04?tab=followers"><img src="https://img.shields.io/github/followers/rajverma04?style=for-the-badge&logo=github&logoColor=white&color=8b3dff&labelColor=0a0614&label=FOLLOWERS" alt="GitHub followers"/></a>
+<img src="https://komarev.com/ghpvc/?username=rajverma04&style=for-the-badge&color=ff3df2&label=PROFILE+VIEWS" alt="Profile views"/>
+
 </div>
 
 <br/>
@@ -22,71 +26,41 @@
 <br/>
 
 <img width="100%" src="assets/header-02.svg" alt="Highlights"/>
-<img width="100%" src="assets/stats.svg" alt="800+ DSA problems solved; AIR 7 in Coding Ninjas Premier League; maximum LeetCode contest rating 1653; B.Tech. CGPA 7.78/10"/>
-
-| Education | Period | Result |
-| --- | --- | --- |
-| **B.Tech. in Computer Science and Engineering**, Lovely Professional University, Phagwara, Punjab | Aug 2023 – Expected Jun 2027 | CGPA: **7.78/10** |
-| **Intermediate**, B.N. Saha DAV Public School, Giridih, Jharkhand | 2021 – 2022 | **83%** |
-
-**Solved 800+ Data Structures and Algorithms problems across LeetCode and GeeksforGeeks.**
-
-[Explore my coding profile](https://codolio.com/profile/rajverma04)
+<a href="https://codolio.com/profile/rajverma04"><img width="100%" src="assets/stats.svg" alt="AIR 7 in Coding Ninjas Premier League; maximum LeetCode contest rating 1653"/></a>
 
 <br/>
 
 <img width="100%" src="assets/header-03.svg" alt="Projects"/>
-<img width="100%" src="assets/arsenal.svg" alt="Freshly mobile app, Docker Code Executor and CodeNexus coding platform"/>
-
-### Freshly — Food Delivery Mobile Application
-
-A React Native app with persistent cart state, dietary filtering, Clerk authentication, live delivery tracking and a real-time kitchen admin portal. The Express API uses PostgreSQL and Prisma, with order lifecycle validation, Zod schemas and rate limiting.
-
-**Built with:** React Native, Expo, TypeScript, Expo Router, Socket.io, PostgreSQL, Prisma, Clerk, Zod.
-
-[View source](https://github.com/rajverma04/freshly-mobile-app)
-
-### Sandboxed Docker Code Execution Microservice
-
-Executes C++, Java and JavaScript inside ephemeral Docker containers with network isolation, read-only code mounts, 256 MB memory limits and 10-second timeouts. Supports single executions, batch test cases and problem submissions, with API-key authentication, cgroups v2 memory monitoring, health checks and automatic cleanup.
-
-**Built with:** Node.js, Express.js, Docker, Linux, REST APIs, cgroups v2.
-
-[View source](https://github.com/rajverma04/docker-code-executor)
-
-### CodeNexus — Online Coding & Evaluation Platform
-
-A full-stack coding platform with a Monaco-powered editor, problem management, code submissions and test-case evaluation. Integrates a Docker compiler service with Judge0 fallback, Gemini-assisted error analysis, JWT and OTP authentication, OAuth 2.0, Redis-backed token revocation and GitHub Actions CI/CD.
-
-**Built with:** React, Node.js, Express.js, MongoDB, Redis, Docker, Judge0, Gemini API, JWT, OAuth 2.0, Zod, Tailwind CSS.
-
-[View source](https://github.com/rajverma04/CodeNexus) · [Live demo](https://codenexusdev.vercel.app)
+<a href="https://github.com/rajverma04/freshly-mobile-app"><img width="100%" src="assets/project-1.svg" alt="Freshly: React Native food delivery app with live rider tracking, kitchen administration, Clerk authentication and PostgreSQL APIs. View source."/></a>
+<br/><br/>
+<a href="https://github.com/rajverma04/docker-code-executor"><img width="100%" src="assets/project-2.svg" alt="Docker Code Executor: isolated C++, Java and JavaScript execution with memory limits, timeouts, monitoring and automatic cleanup. View source."/></a>
+<br/><br/>
+<a href="https://github.com/rajverma04/CodeNexus"><img width="100%" src="assets/project-3.svg" alt="CodeNexus: Monaco editor, Docker and Judge0 code evaluation, Gemini error analysis, JWT and OAuth authentication. View source."/></a>
+<p align="center"><a href="https://codenexusdev.vercel.app"><img src="https://img.shields.io/badge/CodeNexus-Live_Demo-8b3dff?style=for-the-badge&labelColor=0a0614" alt="Open CodeNexus live demo"/></a></p>
 
 <br/>
 
 <img width="100%" src="assets/header-04.svg" alt="Tech stack"/>
 <img width="100%" src="assets/stack.svg" alt="JavaScript, TypeScript, C++, Java, Python, SQL, React, React Native, Node.js, Express, MongoDB, PostgreSQL, Redis, Docker, Kubernetes and AWS"/>
 
-| Area | Technologies |
-| --- | --- |
-| Languages | JavaScript, TypeScript, C++, Java, Python, SQL |
-| Frontend & mobile | React, React Native, Expo, Redux Toolkit, React Router, Tailwind CSS, HTML5 |
-| Backend & security | Node.js, Express.js, REST APIs, WebSockets, JWT, OAuth 2.0, Zod |
-| Data & messaging | MongoDB, PostgreSQL, Prisma, Redis, Apache Kafka |
-| Cloud & DevOps | AWS (EC2, S3), Docker, Kubernetes, GitHub Actions, CI/CD, Linux, Vercel |
-| Tools & observability | Git, GitHub, Postman, API testing, Prometheus, Grafana, Loki |
-| Core computer science | Data Structures & Algorithms, OOP, DBMS, Operating Systems, Computer Networks, System Design |
-
 <br/>
 
 <img width="100%" src="assets/header-05.svg" alt="Open source"/>
-<img width="100%" src="assets/services.svg" alt="REA PR 5116: Electron lifecycle test isolation, fuse handling and macOS process-ownership test setup; validated with 26 focused tests"/>
-
-[REA — PR #5116](https://github.com/morluto/rea/pull/5116): Improved Electron lifecycle test isolation by decoupling tests from environment-specific dependencies. Updated fuse handling and macOS process-ownership checks; validated with 26 focused tests, `npm run check:fast` and `git diff --check`.
+<a href="https://github.com/morluto/rea/pull/5116"><img width="100%" src="assets/services.svg" alt="REA PR 5116: Electron lifecycle test isolation, fuse handling and macOS process-ownership test setup; validated with 26 focused tests"/></a>
 
 <br/>
 
-<img width="100%" src="assets/header-06.svg" alt="Let's connect"/>
+<img width="100%" src="assets/header-06.svg" alt="GitHub contribution grid"/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rajverma04/rajverma04/output/snake-rajverma04-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rajverma04/rajverma04/output/snake-rajverma04-light.svg"/>
+  <img width="100%" src="https://raw.githubusercontent.com/rajverma04/rajverma04/output/snake-rajverma04-dark.svg" alt="Snake animation of Raj Kumar Verma's GitHub contribution history"/>
+</picture>
+
+<br/>
+
+<img width="100%" src="assets/header-07.svg" alt="Let's connect"/>
 
 <div align="center">
 

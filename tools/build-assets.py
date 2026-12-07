@@ -308,11 +308,12 @@ def hero():
 # ── 2. SECTION HEADERS ────────────────────────────────────────────────────────
 SECTIONS = [
     ('01', 'ABOUT ME', '// developer · student · problem solver'),
-    ('02', 'HIGHLIGHTS', '// coding achievements & education'),
+    ('02', 'HIGHLIGHTS', '// competitive programming'),
     ('03', 'PROJECTS', '// mobile apps & backend systems'),
     ('04', 'TECH STACK', '// tools I build with'),
     ('05', 'OPEN SOURCE', '// contributing through code'),
-    ('06', "LET'S CONNECT", '// build · learn · collaborate'),
+    ('06', 'LIVE GRID', '// GitHub contributions · every commit'),
+    ('07', "LET'S CONNECT", '// build · learn · collaborate'),
 ]
 
 
@@ -508,6 +509,42 @@ def panel(title, lines, height=260):
     return doc(1200, height, body)
 
 
+PROJECTS = [
+    ('FRESHLY', 'Food delivery · Mobile application', [
+        'React Native food delivery with persistent carts, dietary filters and Clerk authentication.',
+        'Live rider tracking, GPS-based ETAs and a real-time kitchen administration portal.',
+        'Express APIs with order lifecycle validation, PostgreSQL, Prisma and rate limiting.'
+    ], 'REACT NATIVE · EXPO · TYPESCRIPT · SOCKET.IO · POSTGRESQL · PRISMA'),
+    ('DOCKER CODE EXECUTOR', 'Sandboxed execution · Backend microservice', [
+        'Runs C++, Java and JavaScript in isolated, ephemeral Docker containers.',
+        'Network isolation, read-only mounts, 256 MB memory limits and 10-second timeouts.',
+        'Single and batch execution APIs, API-key authentication, cgroups v2 monitoring and cleanup.'
+    ], 'NODE.JS · EXPRESS · DOCKER · LINUX · REST APIs · CGROUPS V2'),
+    ('CODENEXUS', 'Coding practice · Evaluation platform', [
+        'Monaco-powered editor, problem management, submissions and test-case evaluation.',
+        'Docker compiler with Judge0 fallback and Gemini-assisted compiler/runtime error analysis.',
+        'JWT, OTP and OAuth authentication, Redis token revocation and GitHub Actions CI/CD.'
+    ], 'REACT · NODE.JS · MONGODB · REDIS · DOCKER · JUDGE0 · GEMINI'),
+]
+
+
+def project_card(index, title, subtitle, lines, stack):
+    col = [C, M, G][index]
+    body = card(0, 0, 1200, 350, 24, index * 1.7)
+    body += f'<rect x="32" y="36" width="4" height="70" rx="2" fill="{col}"/>'
+    body += f'<text x="54" y="52" class="m" font-size="12" letter-spacing="2" fill="{col}">PROJECT 0{index + 1} / {esc(subtitle.upper())}</text>'
+    fit(title, 'd8', 32, 0, 1080, 'project title')
+    body += f'<text x="54" y="101" class="d" font-size="32" font-weight="800" fill="url(#ink)">{esc(title)}</text>'
+    for i, line in enumerate(lines):
+        fit(line, 's4', 20, 0, 1090, 'project description')
+        body += f'<text x="54" y="{153 + i * 34}" class="s" font-size="20" fill="{MUT}">{esc(line)}</text>'
+    fit(stack, 'm4', 13, 0, 1090, 'project stack')
+    body += f'<path d="M54 248H1146" stroke="{LINE}"/>'
+    body += f'<text x="54" y="279" class="m" font-size="13" fill="{col}">{esc(stack)}</text>'
+    body += f'<text x="54" y="321" class="m" font-size="13" font-weight="700" letter-spacing="2" fill="{TXT}">EXPLORE SOURCE ON GITHUB →</text>'
+    return doc(1200, 350, body)
+
+
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
     write('hero.svg', hero())
@@ -518,15 +555,11 @@ if __name__ == '__main__':
         'I build full-stack applications, real-time mobile experiences and backend services.',
         'My projects explore secure code execution, authentication and developer tools.',
         'Based in Jalandhar, Punjab, India.'], 280))
-    write('stats.svg', panel('Problem solving & education', [
+    write('stats.svg', panel('Competitive programming', [
         'AIR 7 — Coding Ninjas Premier League',
-        '1653 — Maximum LeetCode contest rating',
-        '7.78 / 10 — B.Tech. Computer Science and Engineering CGPA',
-        '800+ — DSA problems solved across LeetCode and GeeksforGeeks'], 280))
-    write('arsenal.svg', panel('Selected projects', [
-        'Freshly — React Native food delivery app with live tracking and kitchen administration.',
-        'Docker Code Executor — Isolated C++, Java and JavaScript execution with resource limits.',
-        'CodeNexus — Coding practice platform with code evaluation and AI-assisted debugging.'], 250))
+        '1653 — Maximum LeetCode contest rating'], 210))
+    for i, project in enumerate(PROJECTS):
+        write(f'project-{i + 1}.svg', project_card(i, *project))
     write('terminal.svg', terminal())
     write('stack.svg', marquee())
     write('services.svg', panel('Open-source contribution · REA', [
